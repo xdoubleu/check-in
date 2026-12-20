@@ -47,5 +47,6 @@
   ],
   automerge: true,
   automergeType: 'pr',
-  platformAutomerge: true,
+  // Renovate merges on green CI itself; GitHub's "Allow auto-merge" stays off.
+  platformAutomerge: false,
 }
