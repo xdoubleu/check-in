@@ -17,7 +17,7 @@
   "resolutions": {
     "handlebars": "4.7.10",
     "shell-quote": "1.12.0",
-    "tar": "7.5.22",
+    "tar": "8.0.2",
     "browserslist": "4.29.5",
     "compression": "1.8.2",
     "decode-uri-component": "0.5.1",
