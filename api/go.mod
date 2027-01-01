@@ -1,6 +1,6 @@
 module check-in/api
 
-go 1.26.10
+go 1.27.5
 
 require github.com/justinas/alice v1.2.0
 
